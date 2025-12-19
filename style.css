@@ -1,0 +1,73 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f0f0f0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.icons i {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.product {
+    width: 200px;
+    margin: 10px;
+    padding: 10px;
+    border: 5px solid pink;
+    text-align: center;
+}
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.add-to-cart {
+    background-color: black;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.parent img{
+    position: absolute;
+    top: 20px;
+    left: 700px;
+    width: 35px;
+}
+.me img{
+    position: absolute;
+    left: 650px;
+}
+.parent{
+    position: fixed;
+}
+.products{
+    position: absolute;
+    top: 80px;
+}
+#cart{
+   position: absolute; 
+   bottom: 400px;
+   left: 350px;
+   top: 730px;
+}
